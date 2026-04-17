@@ -2,10 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&text=Hi,%20I'm%20Lena!&fontSize=50&fontAlignY=40&fontColor=ffffff&desc=Software%20Engineering%20student%20%7C%20Analyst&descAlignY=70&descSize=18" />
 </p>
 
-<p align="center">
-  <img src="https://media.giphy.com/media/5xtDarvDcBnJBHRRgM/giphy.gif" width="60">
-</p>
-
 ## 👩‍💻 About me
 
 2nd year **Software Engineering** @ **Higher IT School, TSU**  
