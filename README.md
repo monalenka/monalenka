@@ -47,6 +47,8 @@ I speak: `UML` `BPMN` `ISADT`
 ---
 
 ## 👇🏻 Different domains, one approach: analytical thinking.
+🔗 [**analysis-portfolio**](https://github.com/monalenka/analysis-portfolio)
+
 ---
 
 <p align="center">
