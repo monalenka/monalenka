@@ -4,7 +4,7 @@
 
 ## 👩‍💻 About me
 
-2nd year **Software Engineering** @ **Higher IT School, TSU**  
+3rd year **Software Engineering** @ **Higher IT School, TSU**  
 
 ♟️ Chess player — representing my university in tournaments  
 😼 Love cooking and working out to keep my mind clear
